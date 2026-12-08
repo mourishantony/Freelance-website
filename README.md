@@ -8,7 +8,7 @@
 
 Websites, web apps & AI that grow your business.
 
-[Freelance Website](#links) · [Portfolio](https://mourishantonyc.vercel.app) · [Client Project](https://gktourandtravels.com/) · [Hire me](#contact)
+[Freelance Website](https://freelance-website-nu-inky.vercel.app/) · [Portfolio](https://mourishantonyc.vercel.app) · [Client Project](https://gktourandtravels.com/) · [Hire me](#contact)
 
 </div>
 
@@ -97,7 +97,7 @@ A complete website and admin panel for a cab & travel business in **Coimbatore &
 
 | | |
 | --- | --- |
-| 🌐 Freelance website | _Coming soon (add the live URL after deploying)_ |
+| 🌐 Freelance website | [freelance-website-nu-inky.vercel.app](https://freelance-website-nu-inky.vercel.app/) |
 | 👤 Portfolio | [mourishantonyc.vercel.app](https://mourishantonyc.vercel.app) |
 | 🚐 Client project | [gktourandtravels.com](https://gktourandtravels.com/) |
 | 💻 GitHub | [github.com/mourishantony](https://github.com/mourishantony) |

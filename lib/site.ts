@@ -4,7 +4,7 @@ export const SITE = {
   name: 'Mourish Antony C',
   role: 'Freelance Web & AI Developer',
   location: 'Coimbatore, India',
-  url: 'https://mourish-freelance.vercel.app', // update after deploying
+  url: 'https://freelance-website-nu-inky.vercel.app',
   email: 'mourishantonyc@gmail.com',
   whatsapp: '916381032833',
   whatsappDisplay: '+91 63810 32833',
