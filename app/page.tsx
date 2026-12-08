@@ -92,18 +92,26 @@ export default function Home() {
               </dl>
             </div>
 
-            <div className="relative mx-auto w-full max-w-sm lg:max-w-none">
-              <div aria-hidden="true" className="absolute inset-x-6 bottom-0 top-16 rounded-[2rem] bg-gradient-to-b from-accent-strong/40 to-fuchsia-500/10 ring-1 ring-accent/30" />
-              <Image
-                src="/portrait.webp"
-                alt={`Portrait of ${SITE.name}`}
-                width={1080}
-                height={1272}
-                priority
-                sizes="(min-width: 1024px) 40vw, 384px"
-                className="relative mx-auto w-full max-w-md [mask-image:linear-gradient(to_bottom,black_80%,transparent)]"
-              />
-            </div>
+            <a href="#work" className="group relative mx-auto block w-full max-w-md lg:max-w-none">
+              <div aria-hidden="true" className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-accent-strong/40 to-fuchsia-500/10 blur-xl" />
+              <div className="relative overflow-hidden rounded-2xl border border-line bg-surface shadow-2xl shadow-accent-strong/20 transition group-hover:border-accent/50">
+                <div className="flex items-center gap-1.5 border-b border-line px-3 py-2.5" aria-hidden="true">
+                  <span className="size-2.5 rounded-full bg-red-400/70" />
+                  <span className="size-2.5 rounded-full bg-yellow-400/70" />
+                  <span className="size-2.5 rounded-full bg-green-400/70" />
+                  <span className="ml-2 truncate font-mono text-[11px] text-muted">{CASE_STUDY.domain}</span>
+                </div>
+                <Image src={mainShot.src} alt={mainShot.alt} width={1440} height={900} priority sizes="(min-width: 1024px) 40vw, 448px" className="w-full" />
+                <div className="p-5">
+                  <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent">Featured client project</p>
+                  <p className="mt-1.5 flex items-center justify-between gap-3 font-semibold">
+                    {CASE_STUDY.client}
+                    <Icon name="arrow" className="size-4 text-muted transition group-hover:translate-x-1 group-hover:text-accent" />
+                  </p>
+                  <p className="mt-1 text-sm text-muted">Website + admin panel · {CASE_STUDY.location}</p>
+                </div>
+              </div>
+            </a>
           </div>
         </section>
 

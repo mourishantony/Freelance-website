@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="public/portrait.webp" alt="Mourish Antony C" width="180" />
-
 # Mourish Antony C
 
 **Freelance Web & AI Developer · Coimbatore, India**
